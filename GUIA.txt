@@ -1,0 +1,8 @@
+Documento indicativo de para que se usa este repositorio.
+
+Todos los datos y archivos en relación a html y css se ponen aqui para ayudarte con las clases.
+
+En la carpeta texto, ira los textos, codigo o ideas que tengas y has usado antes.
+
+En documentos los archivos con información.
+
